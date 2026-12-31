@@ -1,0 +1,13 @@
+# Built macOS app bundle
+NetSpeedBar.app/
+*.iconset/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Build / scratch artifacts
+*.o
+*.dSYM/
